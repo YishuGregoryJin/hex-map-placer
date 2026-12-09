@@ -1,0 +1,15 @@
+# .NET build and publish output
+[Bb]in/
+[Oo]bj/
+/dist/
+/publish/
+/.dotnet/
+
+# Local map exports and their sequence counter
+output/
+
+# Local IDE state
+.vs/
+.idea/
+*.csproj.user
+*.suo
